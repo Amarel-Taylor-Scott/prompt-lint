@@ -13,5 +13,8 @@ authors = [{ name = "Amarel Taylor Scott" }]
 keywords = ["llm", "agents", "ai", "cli"]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/Amarel-Taylor-Scott/prompt-lint"
+
 [tool.setuptools]
 py-modules = ["prompt_lint"]

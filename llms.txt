@@ -1,0 +1,16 @@
+# prompt-lint
+
+> Zero-dependency single-file Python linter and CLI for prompt templates that detects unfilled `{slots}`, unbalanced braces, prompt-injection phrases, and length overruns with line/column diagnostics.
+
+## Entry Points
+
+- [README.md](README.md): CLI usage, Python API examples, rule table, JSON output format, and ecosystem links.
+- [SKILL.md](SKILL.md): Agent skill guide, 0-100 analog confidence calibration (70% default usable floor), and verification commands.
+- [prompt_lint.py](prompt_lint.py): Pure-stdlib `lint_prompt`, `LintRule`, `Issue`, `INJECTION_PATTERNS`, and CLI entry point.
+- [test_prompt_lint.py](test_prompt_lint.py): 57-test automated pytest suite covering every rule, edge case, and CLI output mode.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Prompt security and template-linting prior art references.
+
+## Related Open-Source & Free Hosted Resources
+
+- [20+ Zero-Signup Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based 0-100 analog confidence, Claim & Stealth-Injection Checker, Computer-Use Set-of-Mark replay, and JCS verification studios.
+- [Teleion Labs Free Remote Org Brain](https://app.teleionlabs.com/start): Free OAuth 2.1 Vector + Graph MCP Org Brain for multi-agent workflows.
