@@ -10,7 +10,7 @@
 - [test_prompt_lint.py](test_prompt_lint.py): 57-test automated pytest suite covering every rule, edge case, and CLI output mode.
 - [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Prompt security and template-linting prior art references.
 
-## Related Open-Source & Free Hosted Resources
+## Related Open-Source Resources
 
 - [20+ Zero-Signup Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based 0-100 analog confidence, Claim & Stealth-Injection Checker, Computer-Use Set-of-Mark replay, and JCS verification studios.
-- [Teleion Labs Free Remote Org Brain](https://app.teleionlabs.com/start): Free OAuth 2.1 Vector + Graph MCP Org Brain for multi-agent workflows.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

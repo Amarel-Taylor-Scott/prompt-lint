@@ -1,0 +1,6 @@
+{"from": "github:Amarel-Taylor-Scott/prompt-lint", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/prompt-lint/README.md#installation", "to": "github:Amarel-Taylor-Scott/prompt-lint", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompt-lint/README.md#related-teleion-labs-ecosystem", "to": "github:Amarel-Taylor-Scott/prompt-lint", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompt-lint/SKILL.md", "to": "github:Amarel-Taylor-Scott/prompt-lint", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompt-lint/prompt_lint.py", "to": "github:Amarel-Taylor-Scott/prompt-lint", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompt-lint/test_prompt_lint.py", "to": "github:Amarel-Taylor-Scott/prompt-lint", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
